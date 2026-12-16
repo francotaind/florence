@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Florence Tours & Travel | Kenya safaris, beaches and flights</title>
+  <meta name="description" content="Kenyan safari, beach and lake holiday packages priced below booking separately. Maasai Mara, Diani, Naivasha, Amboseli, Lamu and more, with local hotels, airlines and the SGR.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23c2410c'/%3E%3Cpath d='M12 44h40L38 22l-8 12-5-6z' fill='%23fde68a'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><span class="logo" aria-hidden="true"></span><span data-biz="name">Florence Tours & Travel</span></a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="links">
+        <a href="#offers">Offers</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#hotels">Hotels</a>
+        <a href="#transport">Flights & SGR</a>
+        <a href="#builder">Trip builder</a>
+        <a href="#contact" class="btn btn-sm">Enquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Proudly Kenyan · Local hotels · Local airlines</p>
+        <h1>See Kenya for less than you'd pay booking it yourself.</h1>
+        <p class="lead">We bundle Kenyan lodges, beach hotels, domestic airlines and the Madaraka Express into packages that cost <strong>10 to 17% less</strong> than buying each part separately at today's published prices.</p>
+        <form class="search" id="hero-search">
+          <label>Where to?
+            <select id="hero-dest"><option value="">Anywhere in Kenya</option></select>
+          </label>
+          <label>Travel style
+            <select id="hero-type">
+              <option value="">Any</option><option value="safari">Safari</option><option value="beach">Beach</option>
+              <option value="lakes">Lakes</option><option value="fly">Fly-in</option><option value="rail">By SGR</option><option value="festive">Festive season</option>
+            </select>
+          </label>
+          <button class="btn" type="submit">Find offers</button>
+        </form>
+        <ul class="stats">
+          <li><b id="stat-offers">16</b> packages</li>
+          <li><b id="stat-dest">10</b> destinations</li>
+          <li><b>8</b> air & rail partners</li>
+          <li><b id="stat-from">KES 9,900</b> trips from</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="offers" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Unbeatable offers</h2>
+          <p>Prices are per person sharing, Kenyan citizen rate. Each card shows what the same trip costs when you book the parts yourself, so you can see the saving.</p>
+        </div>
+        <div class="chips" id="chips" role="toolbar" aria-label="Filter offers"></div>
+        <div class="grid offers" id="offer-grid"></div>
+        <p class="empty" id="offer-empty" hidden>No offers match yet. <a href="#contact">Ask us for a custom trip.</a></p>
+      </div>
+    </section>
+
+    <section id="why" class="section alt">
+      <div class="wrap why">
+        <div>
+          <h2>How we beat the market</h2>
+          <p>We start from the prices anyone can find online, then use the advantages of a local operator.</p>
+        </div>
+        <ol class="why-list">
+          <li><b>Negotiated net rates.</b> Lodges and resorts give registered tour operators contract rates below their public rack rates.</li>
+          <li><b>Mid-week and group blocks.</b> We fill Sunday to Thursday rooms and shared vehicles that hotels would otherwise leave empty.</li>
+          <li><b>Smarter transport.</b> The SGR first class costs KES 4,500 to Mombasa, against KES 6,000 to 9,500 for a one-way flight.</li>
+          <li><b>One booking, one payment.</b> No separate park, flight and hotel bookings, and no surprise transfer costs.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="destinations" class="section">
+      <div class="wrap">
+        <div class="section-head"><h2>Popular destinations</h2><p>Kenya's most-booked safari parks, lakes and beaches.</p></div>
+        <div class="grid dests" id="dest-grid"></div>
+      </div>
+    </section>
+
+    <section id="hotels" class="section alt">
+      <div class="wrap">
+        <div class="section-head"><h2>Featured Kenyan hotels & lodges</h2><p>Published 2026 rates. Florence package prices are lower.</p></div>
+        <div class="chips" id="hotel-chips"></div>
+        <div class="table-wrap"><table class="table" id="hotel-table">
+          <thead><tr><th>Property</th><th>Destination</th><th>Class</th><th>Published rate</th><th>Source</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <section id="transport" class="section">
+      <div class="wrap">
+        <div class="section-head"><h2>Kenyan airlines & the SGR</h2><p>One-way "from" fares in KES found online. Airport taxes may apply.</p></div>
+        <div class="grid transport" id="transport-grid"></div>
+      </div>
+    </section>
+
+    <section id="builder" class="section alt">
+      <div class="wrap builder">
+        <div class="section-head"><h2>Build your trip</h2><p>Start with an offer, add nights and travellers, and see your group price.</p></div>
+        <form id="builder-form" class="builder-form">
+          <label>Package<select id="b-offer"></select></label>
+          <label>Extra nights<input id="b-nights" type="number" min="0" max="10" value="0"></label>
+          <label>Hotel for extra nights<select id="b-hotel"></select></label>
+          <label>Travellers<input id="b-pax" type="number" min="1" max="40" value="2"></label>
+        </form>
+        <div class="quote" id="quote" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap contact">
+        <div>
+          <h2>Book or ask a question</h2>
+          <p>Tell us where and when. We confirm availability and the final price within one working day.</p>
+          <ul class="contact-list">
+            <li>📍 <span data-biz="location"></span></li>
+            <li>📞 <a data-biz="phone" data-href="tel"></a></li>
+            <li>✉️ <a data-biz="email" data-href="mailto"></a></li>
+          </ul>
+        </div>
+        <form id="enquiry" class="enquiry">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Phone or email<input name="contact" required></label>
+          <label>Package<select name="offer" id="e-offer"></select></label>
+          <div class="row">
+            <label>Travel date<input name="date" type="date"></label>
+            <label>Travellers<input name="pax" type="number" min="1" value="2"></label>
+          </div>
+          <label>Nationality / residency
+            <select name="residency"><option>Kenyan citizen</option><option>East African resident</option><option>Non-resident</option></select>
+          </label>
+          <label>Anything else?<textarea name="notes" rows="3"></textarea></label>
+          <button class="btn" type="submit" id="enquiry-btn">Send enquiry</button>
+          <p class="fine">Opens WhatsApp or your email app with your details filled in. Nothing is stored on this website.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><b data-biz="name"></b> · <span data-biz="tagline"></span></p>
+      <p class="fine">Prices are indicative "from" rates in Kenyan shillings, gathered from the public sources below in December 2026, converted at USD 1 = KES <span id="fx"></span> where needed. They change with season and availability and are confirmed at booking. Non-resident rates on request.</p>
+      <details><summary>Price sources</summary><ul id="source-list"></ul></details>
+      <p class="fine">© <span id="year"></span> <span data-biz="name"></span></p>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
